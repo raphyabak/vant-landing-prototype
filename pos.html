@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vant · Vant POS</title>
+<meta name="claude:search" content="Marketing site prototype for Vant, a money and selling platform for African businesses. Browse the home page and pages for business accounts, POS, Atlas on WhatsApp, Storefront, pricing and company. Bold green and ink design with sticker-style cards, similar to a modern fintech landing page.">
+<meta name="description" content="Sell in person. Take cash, transfer or card, keep stock in step with your shop, and close the day with real numbers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="Vant home"><img src="assets/logo/vant-logo.png" alt="Vant" width="127" height="36"></a>
+  <nav class="nav-links" aria-label="Primary"><a href="business.html">Business</a><a href="pos.html" class="on" aria-current="page">POS</a><a href="atlas.html">Atlas</a><a href="storefront.html">Storefront</a><a href="pricing.html">Pricing</a><a href="company.html">Company</a></nav>
+  <div class="nav-actions">
+    <div class="nav-app">
+      <a class="store-pill" id="storePill" href="#app" aria-haspopup="dialog" aria-expanded="false" aria-controls="storePop" aria-label="Download the Vant app">
+        <svg width="14" height="16" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1v11M3.5 8 8 12.5 12.5 8M2 16.5h12"/></svg><span class="sl">Get app</span>
+      </a>
+      <div class="store-pop" id="storePop" role="dialog" aria-label="Get the Vant app" hidden>
+        <b>Get the Vant app</b>
+        <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+      </div>
+    </div>
+    <a class="nav-signin" href="#">Sign in</a>
+    <a class="btn btn-ink btn-sm" href="#">Open an account</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<div class="sheet" id="sheet" aria-hidden="true">
+  <a href="business.html">Business</a><a href="pos.html" class="on" aria-current="page">POS</a><a href="atlas.html">Atlas</a><a href="storefront.html">Storefront</a><a href="pricing.html">Pricing</a><a href="company.html">Company</a>
+  <a class="btn btn-green" href="#">Open an account</a>
+  <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+</div>
+<div class="dlbar" id="dlbar"><span>Vant for business</span><div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="App Store"><img src="assets/badges/appstore.svg" alt=""></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Google Play"><img src="assets/badges/googleplay.png" alt=""></a></div></div>
+
+<!-- dotted path that links the page (desktop) -->
+<svg class="trail" id="trail" aria-hidden="true"></svg>
+
+<main id="top">
+
+
+<section class="shero paper" id="hero" data-path="ink">
+  <div class="wrap shero-grid">
+    <div class="shero-copy">
+      <div class="pill pill-green tilt rv">Vant POS</div>
+      <h1 class="h1 rv">Sell in person. Know your <span class="hl-g">numbers.</span></h1>
+      <p class="lead rv">Take any payment. Stock that updates itself. An end-of-day report that is already done by the time you close.</p>
+      <div class="shero-cta rv"><a class="btn btn-ink btn-lg" href="#">Set up Vant POS</a><a class="ulink" href="#shift">See how a shift works <span aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="shero-vis rv"><div class="shot back"><img src="assets/app/orders-desktop.png" alt="Vant orders screen" width="2160" height="1350"></div>
+        <div class="mini" style="position:absolute;right:0;bottom:-34px;width:300px;rotate:3deg;box-shadow:7px 8px 0 var(--green)"><h4>Split payment</h4><div class="row g"><span>Cash</span><b>₦5,000</b></div><div class="row"><span>Transfer</span><b>₦5,100</b></div><div class="total"><span>Paid</span><b>₦10,100</b></div></div>
+        <div class="sticker yellow" style="left:-12px;top:20px;rotate:-5deg">Stock synced</div></div>
+  </div>
+</section>
+
+<section class="band" data-path="ink">
+  <div class="wrap">
+    <div class="band-head"><span class="tagsq">Accept any payment</span><h2 class="h2 rv">Cash. Transfer. Card. Say yes to all of them.</h2><p class="lead rv">Your customer pays however they like and you get an exact record of how. One checkout handles the lot, including a split between cash and transfer.</p></div>
+    <div class="g4">
+      <article class="card green rv"><span class="no">1</span><h3>Cash</h3><p>Counted into the till and into your shift report.</p></article>
+      <article class="card rv"><span class="no">2</span><h3>Transfer</h3><p>Matched to the sale, so no "let me check the book".</p></article>
+      <article class="card gold rv"><span class="no" style="color:var(--ink)">3</span><h3>Card</h3><p>Customers tap or insert, you get the receipt.</p></article>
+      <article class="card dark rv"><span class="no">+</span><h3>A mix</h3><p>Part cash, part transfer, all in one sale.</p></article>
+    </div>
+  </div>
+</section>
+<section class="band band-soft" data-path="green">
+  <div class="wrap">
+    <div class="fb">
+      <div class="fb-copy">
+        <span class="tagsq ink">Stock</span>
+        <h2 class="h2 rv">Your stock counts itself.</h2>
+        <p>Every sale takes the item out of stock automatically. It is the same inventory your online shop uses, so you never sell what you do not have, and nobody counts shelves at closing time.</p>
+        <ul class="ticks ink rv"><li>Search or scan at the counter</li><li>Receipt printed or shared in one tap</li><li>Refund any sale easily</li><li>Every payment recorded for you</li></ul>
+      </div>
+      <div class="fb-vis rv"><div class="shot"><img src="assets/app/live-desktop.png" alt="Vant shop and stock screen" width="2160" height="1350"></div></div>
+    </div>
+    <div class="fb flip">
+      <div class="fb-copy">
+        <span class="tagsq ink">Cashiers</span>
+        <h2 class="h2 rv">Know exactly who sold what.</h2>
+        <p>Give each cashier their own PIN. Their sales are tracked to them and you see everyone's numbers separately from yours. No guessing at the end of the day.</p>
+      </div>
+      <div class="fb-vis rv"><div class="mini"><h4>Today by cashier</h4><div class="row"><span>Amaka · PIN ••14</span><b>₦64,200</b></div><div class="row"><span>Tunde · PIN ••27</span><b>₦38,900</b></div><div class="row g"><span>You</span><b>₦12,500</b></div></div></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="shift" data-path="ink">
+  <div class="wrap">
+    <div class="band-head"><span class="tagsq">Shifts and closing</span><h2 class="h2 rv">Open. Sell. Close with real numbers, not guesses.</h2><p class="lead rv">Start a shift by entering your float. Sell through the day. Close it and Vant shows what came in, how each customer paid, what was refunded and what is in the till. It takes 30 seconds.</p></div>
+    <ol class="tl">
+      <li class="rv"><span class="n">1</span><div><h3>Add your products</h3><p>Import your catalogue or add items one by one, with prices, stock counts and variants.</p></div></li>
+      <li class="rv"><span class="n">2</span><div><h3>Set up your cashiers</h3><p>Create sign-ins with the permissions and limits that make sense for each role.</p></div></li>
+      <li class="rv"><span class="n">3</span><div><h3>Start selling</h3><p>Open the till, search or scan, take payment, and watch stock update itself.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="closing" data-path="ink">
+  <div class="wrap">
+    <h2 class="h0 rv">Put a real till in every location.</h2>
+    <p class="lead rv">Set up Vant POS in minutes and keep every in-person sale in step with the rest of your business.</p>
+    <div class="rv"><a class="btn btn-green btn-xl" href="#">Set up Vant POS</a></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" id="foot" data-path="ink">
+  <svg class="foot-wave" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120C240 40 420 200 720 120S1200 20 1440 110V400H0Z" fill="#1F8C4D" opacity=".5"/><path d="M0 220C300 140 520 300 800 220S1220 150 1440 210V400H0Z" fill="#0C2B22" opacity=".55"/></svg>
+  <div class="peekers" id="peekers" aria-hidden="true">
+    <div class="peek pk1"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+    <div class="peek pk2"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+  </div>
+  <div class="foot-sheet">
+    <span class="drift d1"></span><span class="drift d2"></span>
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="assets/logo/vant-logo.png" alt="Vant" width="170" height="48">
+        <p>Your shop and your money, in one account.</p>
+        <a class="btn btn-green btn-md" href="#">Open your free account</a>
+        <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+        <div class="ndpr"><div class="ndpr-row"><img src="assets/ndpr-trust-mark.png" alt="NDPR trust mark"><div class="qr">QR</div></div><b>NDPR Data Compliant, 2026</b></div>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Products</h4><a href="business.html">Business account</a><a href="storefront.html">Storefront</a><a href="pos.html">Vant POS</a><a href="atlas.html">Atlas on WhatsApp</a><a href="business.html#books">Invoices and Books</a><a href="business.html#loans">Loans</a></div>
+        <div><h4>Company</h4><a href="company.html">About Vant</a><a href="pricing.html">Pricing</a><a href="company.html#blog">Blog</a><a href="company.html#contact">Contact us</a></div>
+        <div><h4>Developers</h4><a href="#">API documentation</a><a href="#">Help centre</a><h4 class="mt">Legal</h4><a href="#">Terms of service</a><a href="#">Privacy policy</a></div>
+      </div>
+    </div>
+    <div class="legal">
+      <p><b>Disclaimer:</b> Vant operates as a financial technology company and does not provide banking services or hold depositor funds. All financial transactions facilitated by Vant are conducted in partnership with licensed financial institutions in their respective jurisdictions. Vant does not engage in traditional banking activities. By accessing or using Vant's website and services, you acknowledge and agree that Vant is not a bank, and all services are provided through third-party partners.</p>
+      <p><b>Vant</b> is a trade name of Advant Capitol Ltd, a private limited company incorporated in Nigeria. In the United States, <b>Vant</b> is registered as <b>Vant Inc.</b> in the state of Delaware. <b>Vant</b> is a licensed money lender and a licensed multi-purpose cooperative society in Nigeria.</p>
+      <p><b>Vant Inc</b> is a registered MSB with FinCEN United States (USA). Deposits are FDIC insured through our banking partners.</p>
+      <p>Vant™ is a registered trademark representing proprietary financial management software solutions. This trademark ensures the integrity, authenticity, and exclusivity of Vant's offerings while underscoring its commitment to providing secure and reliable financial technology services.</p>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Vant. All rights reserved. Made in Lagos.</span>
+      <div class="socials">
+        <a href="https://www.instagram.com/vantappafrica" aria-label="Instagram" class="so-ig"><img src="assets/socials/instagram.svg" alt=""></a>
+        <a href="https://x.com/vantappafrica" aria-label="X" class="so-x"><img src="assets/socials/x.svg" alt=""></a>
+        <a href="https://www.linkedin.com/company/vantafrica" aria-label="LinkedIn" class="so-in"><img src="assets/socials/linkedin.svg" alt=""></a>
+      </div>
+    </div>
+    <div class="wordmark" aria-hidden="true"><img id="wordmark" src="assets/logo/vant-logo.png" alt=""></div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

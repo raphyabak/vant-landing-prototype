@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vant · Atlas on WhatsApp</title>
+<meta name="claude:search" content="Marketing site prototype for Vant, a money and selling platform for African businesses. Browse the home page and pages for business accounts, POS, Atlas on WhatsApp, Storefront, pricing and company. Bold green and ink design with sticker-style cards, similar to a modern fintech landing page.">
+<meta name="description" content="Your business assistant, already in your WhatsApp. Invoice customers, check your numbers, log receipts and send money by message.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="Vant home"><img src="assets/logo/vant-logo.png" alt="Vant" width="127" height="36"></a>
+  <nav class="nav-links" aria-label="Primary"><a href="business.html">Business</a><a href="pos.html">POS</a><a href="atlas.html" class="on" aria-current="page">Atlas</a><a href="storefront.html">Storefront</a><a href="pricing.html">Pricing</a><a href="company.html">Company</a></nav>
+  <div class="nav-actions">
+    <div class="nav-app">
+      <a class="store-pill" id="storePill" href="#app" aria-haspopup="dialog" aria-expanded="false" aria-controls="storePop" aria-label="Download the Vant app">
+        <svg width="14" height="16" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1v11M3.5 8 8 12.5 12.5 8M2 16.5h12"/></svg><span class="sl">Get app</span>
+      </a>
+      <div class="store-pop" id="storePop" role="dialog" aria-label="Get the Vant app" hidden>
+        <b>Get the Vant app</b>
+        <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+      </div>
+    </div>
+    <a class="nav-signin" href="#">Sign in</a>
+    <a class="btn btn-ink btn-sm" href="#">Open an account</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<div class="sheet" id="sheet" aria-hidden="true">
+  <a href="business.html">Business</a><a href="pos.html">POS</a><a href="atlas.html" class="on" aria-current="page">Atlas</a><a href="storefront.html">Storefront</a><a href="pricing.html">Pricing</a><a href="company.html">Company</a>
+  <a class="btn btn-green" href="#">Open an account</a>
+  <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+</div>
+<div class="dlbar" id="dlbar"><span>Vant for business</span><div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="App Store"><img src="assets/badges/appstore.svg" alt=""></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Google Play"><img src="assets/badges/googleplay.png" alt=""></a></div></div>
+
+<!-- dotted path that links the page (desktop) -->
+<svg class="trail" id="trail" aria-hidden="true"></svg>
+
+<main id="top">
+
+
+<section class="shero paper" id="hero" data-path="ink">
+  <div class="wrap shero-grid">
+    <div class="shero-copy">
+      <div class="pill pill-green tilt rv">Atlas · on WhatsApp</div>
+      <h1 class="h1 rv">Your business assistant, <span class="hl-g">in WhatsApp.</span></h1>
+      <p class="lead rv">Tell Atlas to send an invoice. Ask how much you made today. Snap a receipt and it logs the expense. Atlas is not a chatbot, it actually does things.</p>
+      <div class="shero-cta rv"><a class="btn btn-ink btn-lg" href="#">Connect Atlas to my business</a><a class="ulink" href="#six">See what it can do <span aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="shero-vis rv"><div class="atlas-phone rv" id="atlasPhone">
+      <div class="aphone">
+        <div class="a-head"><div class="a-av">A</div><div><b>Atlas AI</b><span>online</span></div></div>
+        <div class="a-chat" id="chat">
+          <div class="msg user">how much today</div>
+          <div class="typing"><i></i><i></i><i></i></div>
+          <div class="msg bot">You've made <b>₦84,500</b> today, from 3 orders. That's 42% up on yesterday. 2 orders still need to be dispatched.</div>
+          <div class="msg user">invoice Emeka ₦45,000 for 3 bags due in 7 days</div>
+          <div class="typing"><i></i><i></i><i></i></div>
+          <div class="msg bot inv"><div class="inv-card"><small>Invoice #1042 · due 21 Aug</small><b>₦45,000</b></div><span>Invoice ready. Confirm?</span><div class="inv-btns"><em class="ok">Create Invoice</em><em>Cancel</em></div></div>
+          <div class="msg user">[photo of a receipt]</div>
+          <div class="typing"><i></i><i></i><i></i></div>
+          <div class="msg bot">Logged <b>₦12,400</b> as a stock expense. Want it under Packaging?</div>
+        </div>
+      </div>
+      <div class="sticker green st-a">Snap a receipt.<br>Expense logged.</div>
+      <div class="sticker pink st-b">No new app to learn</div>
+    </div></div>
+  </div>
+</section>
+
+<section class="band" id="six" data-path="ink">
+  <div class="wrap">
+    <div class="band-head"><span class="tagsq">Six jobs, one message</span><h2 class="h2 rv">You do not open an app. You just message Atlas.</h2><p class="lead rv">In plain English or Pidgin, it understands amounts like "45k" and "1.2m", and it does two jobs in one message if you ask.</p></div>
+    <div class="g3">
+      <article class="card rv"><span class="tagsq">Invoice a customer</span><h3>"invoice Emeka ₦45,000 for 3 bags"</h3><p>Created, payment link attached, sent.</p></article>
+      <article class="card green rv"><span class="tagsq ink">Check your numbers</span><h3>"how much today?"</h3><p>Live revenue, orders and your top product.</p></article>
+      <article class="card rv"><span class="tagsq">Log a receipt</span><h3>Snap a photo</h3><p>Amount and vendor read for you, expense logged.</p></article>
+      <article class="card dark rv"><span class="tagsq">Send money</span><h3>Type it or photograph it</h3><p>An account number typed or on paper. You confirm, then enter your PIN.</p></article>
+      <article class="card rv"><span class="tagsq">Add a product</span><h3>Photograph what you sell</h3><p>Name, description and category written for you, live on your shop.</p></article>
+      <article class="card gold rv"><span class="tagsq ink">Check orders</span><h3>"pending orders"</h3><p>What still needs to be dispatched, in one list.</p></article>
+    </div>
+  </div>
+</section>
+<section class="band band-ink" data-path="green">
+  <div class="wrap">
+    <div class="fb">
+      <div class="fb-copy">
+        <span class="tagsq">Send money</span>
+        <h2 class="h2 light rv">Send money by typing it, or by photographing it.</h2>
+        <p>Type "send 5k to Ade OPay 0812345678" and Atlas knows what you mean. If someone writes an account number on paper, take a photo. Atlas reads it, even handwriting, finds the account name and shows the fee. It only moves the money after you confirm.</p>
+        <ul class="ticks light rv"><li>Reads numbers on receipts, cards and screenshots</li><li>Checks the account name first</li><li>Your PIN goes in a secure field and never stays in the chat</li></ul>
+      </div>
+      <div class="fb-vis rv"><div class="mini"><h4>Photo · handwritten account number</h4><div class="row g"><span>Emeka Okafor · Access Bank</span><b>0123456789</b></div><div class="row"><span>Amount</span><b>₦15,000</b></div><div class="row y"><span>Fee</span><b>₦26.88</b></div><div class="total"><span>Total</span><b>₦15,026.88</b></div><div class="btnrow"><em class="ok">Enter PIN to confirm</em></div></div></div>
+    </div>
+  </div>
+</section>
+<section class="band" data-path="ink">
+  <div class="wrap">
+    <div class="fb">
+      <div class="fb-copy">
+        <span class="tagsq">Ask it</span>
+        <h2 class="h2 rv">Ask Atlas. Get a real answer in plain English.</h2>
+        <p>No dashboard to find and no graph to decode. Atlas pulls the live numbers from your business and answers like a person.</p>
+        <div class="chips"><em>How much did I make last Tuesday?</em><em>Who hasn't paid me yet?</em><em>What's my best-selling product?</em><em>How is this week against last?</em><em>How many orders are pending?</em></div>
+      </div>
+      <div class="fb-vis rv"><div class="mini"><h4>Atlas · online</h4><div class="row"><span>how much this week</span></div><div class="row g" style="font-weight:500;line-height:1.45;display:block">This week you made <b style="font-size:inherit">₦312,500</b> from 18 orders, up 28% on last week. Best product: Ankara Blazer (7 sold). 3 orders still need dispatching.</div></div></div>
+    </div>
+    <div class="fb flip">
+      <div class="fb-copy">
+        <span class="tagsq">It speaks first</span>
+        <h2 class="h2 rv">You did not ask. Atlas messaged you anyway.</h2>
+        <p>Atlas watches your business in the background. Owners and managers get a note when an order is stuck over 2 hours, stock is down to 3 or fewer, a customer pays, or a day runs 30% ahead of yesterday. A daily summary is optional.</p>
+      </div>
+      <div class="fb-vis rv"><div class="mini"><h4>Atlas · just now</h4><div class="row y"><span>Order #208 has waited 2 hours</span></div><div class="row"><span>Ankara Blazer: 3 left</span></div><div class="row g"><span>Ngozi O. just paid ₦38,000</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="closing" data-path="ink">
+  <div class="wrap">
+    <h2 class="h0 rv">Meet the teammate who never logs off.</h2>
+    <p class="lead rv">Connect Atlas to your business and start with one message.</p>
+    <div class="rv"><a class="btn btn-green btn-xl" href="#">Connect Atlas</a></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" id="foot" data-path="ink">
+  <svg class="foot-wave" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120C240 40 420 200 720 120S1200 20 1440 110V400H0Z" fill="#1F8C4D" opacity=".5"/><path d="M0 220C300 140 520 300 800 220S1220 150 1440 210V400H0Z" fill="#0C2B22" opacity=".55"/></svg>
+  <div class="peekers" id="peekers" aria-hidden="true">
+    <div class="peek pk1"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+    <div class="peek pk2"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+  </div>
+  <div class="foot-sheet">
+    <span class="drift d1"></span><span class="drift d2"></span>
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="assets/logo/vant-logo.png" alt="Vant" width="170" height="48">
+        <p>Your shop and your money, in one account.</p>
+        <a class="btn btn-green btn-md" href="#">Open your free account</a>
+        <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+        <div class="ndpr"><div class="ndpr-row"><img src="assets/ndpr-trust-mark.png" alt="NDPR trust mark"><div class="qr">QR</div></div><b>NDPR Data Compliant, 2026</b></div>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Products</h4><a href="business.html">Business account</a><a href="storefront.html">Storefront</a><a href="pos.html">Vant POS</a><a href="atlas.html">Atlas on WhatsApp</a><a href="business.html#books">Invoices and Books</a><a href="business.html#loans">Loans</a></div>
+        <div><h4>Company</h4><a href="company.html">About Vant</a><a href="pricing.html">Pricing</a><a href="company.html#blog">Blog</a><a href="company.html#contact">Contact us</a></div>
+        <div><h4>Developers</h4><a href="#">API documentation</a><a href="#">Help centre</a><h4 class="mt">Legal</h4><a href="#">Terms of service</a><a href="#">Privacy policy</a></div>
+      </div>
+    </div>
+    <div class="legal">
+      <p><b>Disclaimer:</b> Vant operates as a financial technology company and does not provide banking services or hold depositor funds. All financial transactions facilitated by Vant are conducted in partnership with licensed financial institutions in their respective jurisdictions. Vant does not engage in traditional banking activities. By accessing or using Vant's website and services, you acknowledge and agree that Vant is not a bank, and all services are provided through third-party partners.</p>
+      <p><b>Vant</b> is a trade name of Advant Capitol Ltd, a private limited company incorporated in Nigeria. In the United States, <b>Vant</b> is registered as <b>Vant Inc.</b> in the state of Delaware. <b>Vant</b> is a licensed money lender and a licensed multi-purpose cooperative society in Nigeria.</p>
+      <p><b>Vant Inc</b> is a registered MSB with FinCEN United States (USA). Deposits are FDIC insured through our banking partners.</p>
+      <p>Vant™ is a registered trademark representing proprietary financial management software solutions. This trademark ensures the integrity, authenticity, and exclusivity of Vant's offerings while underscoring its commitment to providing secure and reliable financial technology services.</p>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Vant. All rights reserved. Made in Lagos.</span>
+      <div class="socials">
+        <a href="https://www.instagram.com/vantappafrica" aria-label="Instagram" class="so-ig"><img src="assets/socials/instagram.svg" alt=""></a>
+        <a href="https://x.com/vantappafrica" aria-label="X" class="so-x"><img src="assets/socials/x.svg" alt=""></a>
+        <a href="https://www.linkedin.com/company/vantafrica" aria-label="LinkedIn" class="so-in"><img src="assets/socials/linkedin.svg" alt=""></a>
+      </div>
+    </div>
+    <div class="wordmark" aria-hidden="true"><img id="wordmark" src="assets/logo/vant-logo.png" alt=""></div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

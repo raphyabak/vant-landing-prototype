@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vant · Pricing</title>
+<meta name="claude:search" content="Marketing site prototype for Vant, a money and selling platform for African businesses. Browse the home page and pages for business accounts, POS, Atlas on WhatsApp, Storefront, pricing and company. Bold green and ink design with sticker-style cards, similar to a modern fintech landing page.">
+<meta name="description" content="No monthly plan. Opening an account, your wallet, your shop and your books are free. Extras cost tokens at ₦10 each.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav-logo" href="index.html" aria-label="Vant home"><img src="assets/logo/vant-logo.png" alt="Vant" width="127" height="36"></a>
+  <nav class="nav-links" aria-label="Primary"><a href="business.html">Business</a><a href="pos.html">POS</a><a href="atlas.html">Atlas</a><a href="storefront.html">Storefront</a><a href="pricing.html" class="on" aria-current="page">Pricing</a><a href="company.html">Company</a></nav>
+  <div class="nav-actions">
+    <div class="nav-app">
+      <a class="store-pill" id="storePill" href="#app" aria-haspopup="dialog" aria-expanded="false" aria-controls="storePop" aria-label="Download the Vant app">
+        <svg width="14" height="16" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 1v11M3.5 8 8 12.5 12.5 8M2 16.5h12"/></svg><span class="sl">Get app</span>
+      </a>
+      <div class="store-pop" id="storePop" role="dialog" aria-label="Get the Vant app" hidden>
+        <b>Get the Vant app</b>
+        <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+      </div>
+    </div>
+    <a class="nav-signin" href="#">Sign in</a>
+    <a class="btn btn-ink btn-sm" href="#">Open an account</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<div class="sheet" id="sheet" aria-hidden="true">
+  <a href="business.html">Business</a><a href="pos.html">POS</a><a href="atlas.html">Atlas</a><a href="storefront.html">Storefront</a><a href="pricing.html" class="on" aria-current="page">Pricing</a><a href="company.html">Company</a>
+  <a class="btn btn-green" href="#">Open an account</a>
+  <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+</div>
+<div class="dlbar" id="dlbar"><span>Vant for business</span><div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="App Store"><img src="assets/badges/appstore.svg" alt=""></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Google Play"><img src="assets/badges/googleplay.png" alt=""></a></div></div>
+
+<!-- dotted path that links the page (desktop) -->
+<svg class="trail" id="trail" aria-hidden="true"></svg>
+
+<main id="top">
+
+
+<section class="shero paper center" id="hero" data-path="ink">
+  <div class="wrap shero-grid">
+    <div class="shero-copy">
+      <div class="pill pill-green tilt rv">Pricing</div>
+      <h1 class="h1 rv">No monthly plan. <span class="hl-g">Pay for what you use.</span></h1>
+      <p class="lead rv">Opening an account is free, and so is running your money and your shop. Extras cost tokens, at ₦10 each. You start with 10 free.</p>
+      <div class="shero-cta rv"></div>
+    </div>
+    
+  </div>
+</section>
+
+<section class="pricing" id="pricing" data-path="ink">
+  <div class="wrap">
+    <div class="pr-grid">
+      <article class="free rv">
+        <small>Always free</small><h3>The things you run on.</h3>
+        <ul class="ticks ink"><li>Your account, wallet and transfers</li><li>Selling: orders, sales and getting paid</li><li>Your shop, and your own web address</li><li>Stock and inventory</li><li>Bookkeeping and your accounts</li><li>Business loans, when you qualify</li><li>Asking AI about your numbers</li></ul>
+      </article>
+      <article class="paid rv">
+        <div class="paid-top"><div><small>Costs tokens</small><h3>The extras.</h3></div><div class="tokentag">1 token = ₦10</div></div>
+        <div class="calc" id="calc">
+          <label><span>Invoices a month</span><output data-o="0">12</output><input type="range" min="0" max="200" value="12" data-k="0"></label>
+          <label><span>Receipts scanned</span><output data-o="1">30</output><input type="range" min="0" max="200" value="30" data-k="1"></label>
+          <label><span>Texts or emails to customers</span><output data-o="2">40</output><input type="range" min="0" max="400" value="40" data-k="2"></label>
+          <div class="calc-out"><div><small>That is about</small><b id="calcTokens">82</b><span> tokens</span></div><div class="calc-naira"><b id="calcNaira">₦820</b><span>a month</span></div></div>
+          <p class="fine dark" id="calcPack"></p>
+        </div>
+      </article>
+    </div>
+    <div class="packs">
+      <div class="pack rv"><b>100 tokens</b><span>₦1,000</span></div>
+      <div class="pack rec rv"><b>250 tokens</b><span>₦2,500 · recommended</span></div>
+      <div class="pack rv"><b>500 tokens</b><span>₦5,000</span></div>
+      <div class="pack rv"><b>1,000 tokens</b><span>₦10,000</span></div>
+    </div>
+    <p class="fine dark rv">Buy from your wallet whenever you like, or switch on auto top-up. The slider uses today's rates of 1 token per invoice, receipt scan or message, and rates can change.</p>
+  </div>
+</section>
+
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq" data-path="ink">
+  <div class="wrap faq-grid">
+    <div class="faq-left">
+      <div class="pill pill-green tilt rv">FAQ</div>
+      <h2 class="h1 rv">Before you sign up, you'll want to know.</h2>
+      <p class="lead rv">Still stuck? Real people answer on support@vant.ng, any day, any hour.</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="q open rv" id="faq-free"><button aria-expanded="true"><span>Is Vant really free?</span><i></i></button><div class="a"><p>Yes to open, and to run your money and shop. Your account, wallet, selling, stock, storefront, books and loans cost nothing. A few extras, like invoices, payment links and AI, cost tokens at ₦10 each, and you start with 10 free.</p></div></div>
+      <div class="q rv" id="faq-need"><button aria-expanded="false"><span>What do I need to open an account?</span><i></i></button><div class="a"><p>Your name and an email address. Pick your business name and shop link, add your first product, and you can start selling. When you want to get paid out, you verify with your BVN.</p></div></div>
+      <div class="q rv" id="faq-limits"><button aria-expanded="false"><span>How much can I send and keep in my account?</span><i></i></button><div class="a"><p>It depends on your verification level. The more you verify, the higher the daily amount you can send and the more you can hold. Your exact limits are always shown in the app, before you send.</p></div></div>
+      <div class="q rv" id="faq-safe"><button aria-expanded="false"><span>Is my money safe?</span><i></i></button><div class="a"><p>Vant is a financial technology company, not a bank. Your money is held with licensed banking partners. Every transfer checks the account name first and needs your PIN, and you get an alert when money moves.</p></div></div>
+      <div class="q rv" id="faq-abroad"><button aria-expanded="false"><span>Can customers abroad pay me?</span><i></i></button><div class="a"><p>Yes. They pay your shop link by card in naira, pounds or dollars, and international cards are accepted. Each currency lands in its own wallet, next to your naira.</p></div></div>
+      <div class="q rv" id="faq-rc"><button aria-expanded="false"><span>Do I need a registered business?</span><i></i></button><div class="a"><p>No. You can open an account and sell as an individual trader. If you do have an RC or BN number, add it to verify your business. Business loans are for verified accounts.</p></div></div>
+      <div class="q rv" id="faq-team"><button aria-expanded="false"><span>Can I pay my team in one go?</span><i></i></button><div class="a"><p>Yes. Add your people once, then pay them all together with a bulk payment or payroll run. It costs 1 token per person paid.</p></div></div>
+      <div class="q rv" id="faq-loan"><button aria-expanded="false"><span>Can I get a loan through Vant?</span><i></i></button><div class="a"><p>Yes, if you are a verified business in Nigeria. The owner or finance role applies inside Vant, our team reviews it, and you see the terms, fees and repayment schedule before you accept. Repay daily, weekly or monthly from your wallet.</p></div></div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="closing" data-path="ink">
+  <div class="wrap">
+    <h2 class="h0 rv">Free to open. Pay only for the extras.</h2>
+    <p class="lead rv">Takes about five minutes.</p>
+    <div class="rv"><a class="btn btn-green btn-xl" href="#">Open your free account</a></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="foot" id="foot" data-path="ink">
+  <svg class="foot-wave" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120C240 40 420 200 720 120S1200 20 1440 110V400H0Z" fill="#1F8C4D" opacity=".5"/><path d="M0 220C300 140 520 300 800 220S1220 150 1440 210V400H0Z" fill="#0C2B22" opacity=".55"/></svg>
+  <div class="peekers" id="peekers" aria-hidden="true">
+    <div class="peek pk1"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+    <div class="peek pk2"><div class="eye"><i></i></div><div class="eye"><i></i></div></div>
+  </div>
+  <div class="foot-sheet">
+    <span class="drift d1"></span><span class="drift d2"></span>
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="assets/logo/vant-logo.png" alt="Vant" width="170" height="48">
+        <p>Your shop and your money, in one account.</p>
+        <a class="btn btn-green btn-md" href="#">Open your free account</a>
+        <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
+        <div class="ndpr"><div class="ndpr-row"><img src="assets/ndpr-trust-mark.png" alt="NDPR trust mark"><div class="qr">QR</div></div><b>NDPR Data Compliant, 2026</b></div>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Products</h4><a href="business.html">Business account</a><a href="storefront.html">Storefront</a><a href="pos.html">Vant POS</a><a href="atlas.html">Atlas on WhatsApp</a><a href="business.html#books">Invoices and Books</a><a href="business.html#loans">Loans</a></div>
+        <div><h4>Company</h4><a href="company.html">About Vant</a><a href="pricing.html">Pricing</a><a href="company.html#blog">Blog</a><a href="company.html#contact">Contact us</a></div>
+        <div><h4>Developers</h4><a href="#">API documentation</a><a href="#">Help centre</a><h4 class="mt">Legal</h4><a href="#">Terms of service</a><a href="#">Privacy policy</a></div>
+      </div>
+    </div>
+    <div class="legal">
+      <p><b>Disclaimer:</b> Vant operates as a financial technology company and does not provide banking services or hold depositor funds. All financial transactions facilitated by Vant are conducted in partnership with licensed financial institutions in their respective jurisdictions. Vant does not engage in traditional banking activities. By accessing or using Vant's website and services, you acknowledge and agree that Vant is not a bank, and all services are provided through third-party partners.</p>
+      <p><b>Vant</b> is a trade name of Advant Capitol Ltd, a private limited company incorporated in Nigeria. In the United States, <b>Vant</b> is registered as <b>Vant Inc.</b> in the state of Delaware. <b>Vant</b> is a licensed money lender and a licensed multi-purpose cooperative society in Nigeria.</p>
+      <p><b>Vant Inc</b> is a registered MSB with FinCEN United States (USA). Deposits are FDIC insured through our banking partners.</p>
+      <p>Vant™ is a registered trademark representing proprietary financial management software solutions. This trademark ensures the integrity, authenticity, and exclusivity of Vant's offerings while underscoring its commitment to providing secure and reliable financial technology services.</p>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Vant. All rights reserved. Made in Lagos.</span>
+      <div class="socials">
+        <a href="https://www.instagram.com/vantappafrica" aria-label="Instagram" class="so-ig"><img src="assets/socials/instagram.svg" alt=""></a>
+        <a href="https://x.com/vantappafrica" aria-label="X" class="so-x"><img src="assets/socials/x.svg" alt=""></a>
+        <a href="https://www.linkedin.com/company/vantafrica" aria-label="LinkedIn" class="so-in"><img src="assets/socials/linkedin.svg" alt=""></a>
+      </div>
+    </div>
+    <div class="wordmark" aria-hidden="true"><img id="wordmark" src="assets/logo/vant-logo.png" alt=""></div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
