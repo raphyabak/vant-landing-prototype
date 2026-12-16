@@ -1125,3 +1125,44 @@ body{font-size:16px}
   .js .c2-stage:not(.in) .wbx,.js .c2-stage:not(.in) .wgrp{opacity:1;transform:none}
 }
 @media (prefers-reduced-motion:reduce){.js .c2-stage:not(.in) .wbx,.js .c2-stage:not(.in) .wgrp{opacity:1;transform:none}}
+/* Hero dot grid, as in the Paper design */
+.hero{background-image:radial-gradient(circle,rgba(38,174,95,.26) 1.5px,transparent 1.8px);background-size:28px 28px}
+
+/* ---- Hero phone: WhatsApp look ---- */
+.aphone{display:flex;flex-direction:column}
+.a-head{background:#008069;padding:26px 14px 12px 10px;gap:8px;color:#fff}
+.a-head>svg:nth-of-type(2){margin-left:10px}.a-head>svg:nth-of-type(3){margin-left:4px}
+.a-who{flex:1;margin-left:2px}
+.a-who b{display:flex;align-items:center;gap:6px;font-weight:600;font-size:17px}
+.a-who span{font-size:13px;color:#D6EDE7}
+.a-chat{background:#ECE5DD;height:auto;flex:1;padding:12px;gap:6px}
+.a-chat .c2-date{align-self:center;background:#fff;border-radius:8px;padding:4px 12px;font-size:12.5px;font-weight:500;color:#54656F;margin-bottom:2px}
+.a-chat .msg{max-width:84%;padding:7px 11px 5px;font-size:16px;line-height:22px;color:#111B21;display:flex;flex-direction:column}
+.a-chat .msg.user{background:#D9FDD3;border-radius:12px 0 12px 12px}
+.a-chat .msg.bot{background:#fff;border-radius:0 12px 12px 12px}
+.a-chat .msg .tm{align-self:flex-end;display:flex;align-items:center;gap:3px;font-size:11px;color:#667781;margin-top:1px}
+.a-chat .msg.photo{padding:3px;position:relative}
+.a-chat .msg.photo img{display:block;width:190px;height:135px;object-fit:cover;object-position:50% 30%;border-radius:10px}
+.a-chat .msg.photo .tm{position:absolute;right:9px;bottom:6px;color:#fff;margin:0}
+.js .msg.shown{display:flex}
+.msg.inv{width:86%;padding-bottom:0;overflow:hidden}
+.msg.inv .itxt{margin-bottom:0}
+.inv-card{border-left:3px solid var(--green)}
+.inv-btns{flex-direction:column;gap:0;margin:6px -11px 0}
+.inv-btns em{border:0;border-top:1px solid #E6E9EA;border-radius:0;padding:10px;font-weight:600;font-size:16px;color:#00A5F4;background:#fff}
+.inv-btns .ok{animation:none}
+.msg.inv.shown .ok{animation:tap 1.2s 1.6s var(--ease) both}
+.a-input{background:#ECE5DD;padding:6px 8px 12px;display:flex;align-items:center;gap:8px}
+.a-field{flex:1;background:#fff;border-radius:999px;padding:10px 14px;display:flex;align-items:center;gap:12px}
+.a-field span{flex:1;font-size:16px;color:#667781}
+.a-chat .msg{display:block}
+.js .msg.shown{display:block}
+.a-chat .msg .tm{display:flex;justify-content:flex-end}
+.a-chat .msg.photo .tm{position:absolute}
+.inv-card{margin-bottom:6px}
+.inv-btns{display:flex}
+.a-chat>*{flex-shrink:0}
+/* keep the chat hidden until each message is played */
+.js .a-chat .msg:not(.shown),.js .a-chat .typing:not(.shown){display:none}
+.js .a-chat .msg.shown{display:block;animation:bubble .35s var(--spring)}
+.js .a-chat .typing.shown{display:flex}
