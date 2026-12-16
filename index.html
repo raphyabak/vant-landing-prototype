@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="claude:search" content="Marketing site prototype for Vant, a money and selling platform for African businesses. Browse the home page and pages for business accounts, POS, Atlas on WhatsApp, Storefront, pricing and company. Bold green and ink design with sticker-style cards, similar to a modern fintech landing page.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vant · Your shop and your money, in one account</title>
-<meta name="claude:search" content="Marketing site prototype for Vant, a money and selling platform for African businesses. Browse the home page and pages for business accounts, POS, Atlas on WhatsApp, Storefront, pricing and company. Bold green and ink design with sticker-style cards, similar to a modern fintech landing page.">
 <meta name="description" content="Sell online, get paid in naira, pounds or dollars, ship, keep your books and borrow. One account for your business.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -185,16 +185,33 @@
   </div>
 </section>
 
-<section class="caps" data-path="green">
+<section class="caps caps2" data-path="green">
   <div class="wrap">
-    <h2 class="h2 light rv">Say it. Snap it. Ask it. Atlas does the rest.</h2>
-    <p class="lead light rv">It reads English, Nigerian Pidgin and the way people really type amounts. No menus to learn, no app to install.</p>
-    <div class="caps-grid">
-      <article class="cap rv"><span class="tagsq">Say it</span><h3>Type it the way you talk</h3><p>Pidgin, Yoruba, Hausa or Igbo mixed in with English is fine. "45k" and "1.2m" are understood. Put two jobs in one message and it does both.</p><div class="chips"><em>shey anybody dey owe me?</em><em>dash Emeka 5k</em></div></article>
-      <article class="cap cap-green rv"><span class="tagsq ink">Snap it</span><h3>Send a photo, get an entry</h3>
-        <ul class="snap"><li><span>Receipt</span><b>Expense logged</b></li><li><span>Product photo</span><b>Listing started</b></li><li><span>Sales invoice</span><b>Income logged</b></li><li><span>Account number</span><b>Transfer ready</b></li></ul></article>
-      <article class="cap rv"><span class="tagsq">Let it tell you</span><h3>It messages you first</h3><p>Owners and managers get a note when something needs them: an order stuck over 2 hours, stock down to 3 or fewer, a customer paying, a day 30% up on yesterday, and an optional daily summary.</p></article>
-      <article class="cap cap-dark rv"><span class="tagsq">Safe with money</span><h3>Money moves only when you say</h3><p>Atlas checks the account name, asks you to confirm, then asks for your transfer PIN. The PIN is never kept in the chat history.</p></article>
+    <span class="tagsq rv">Atlas on WhatsApp</span>
+    <h2 class="h2 light rv">Say it. Snap it. Ask it. <span class="hl-g">Atlas does the rest.</span></h2>
+    <p class="lead light rv">It reads English, Nigerian Pidgin and the way people really type amounts. No menus to learn.</p>
+    <span class="c2-pill rv">No app to install</span>
+    <div class="c2-stage rv" id="c2Stage">
+      <div class="c2-phone">
+        <div class="c2-head"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span class="c2-av">A</span><div class="c2-who"><b>Atlas<i class="c2-ver"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></i></b><small>online</small></div>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="M15 10l6-3v10l-6-3"/></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></div>
+        <div class="c2-chat">
+          <span class="c2-date">TODAY</span>
+          <div class="wbx out" style="--i:0"><p>shey anybody dey owe me?</p><span class="tm">10:02<svg class="tk" width="16" height="11" viewBox="0 0 24 16" fill="none" stroke="#53BDEB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 9l4 4L14 3M9 12l2 1.5L21 3"/></svg></span></div>
+          <div class="wbx in" id="c2L1" style="--i:1"><p>2 invoices never paid:<br><b>Kemi S.</b> · ₦22,000 (3 days late)<br><b>Bayo T.</b> · ₦60,000 (due Friday)</p><span class="tm">10:02</span></div>
+          <div class="wbx out photo" style="--i:2"><img src="assets/photos/atlas-receipt.jpg" alt="Photo of a printed receipt" width="190" height="135" loading="lazy"><span class="tm">10:03<svg class="tk" width="16" height="11" viewBox="0 0 24 16" fill="none" stroke="#53BDEB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 9l4 4L14 3M9 12l2 1.5L21 3"/></svg></span></div>
+          <div class="wbx in" id="c2L2" style="--i:3"><p><b>Expense logged</b><br>₦12,500 · Supplies</p><span class="tm">10:03</span></div>
+          <div class="wbx in" id="c2L3" style="--i:4"><p><b>Payment received</b><br>Ngozi O. just paid ₦38,000.</p><span class="tm">13:27</span></div>
+          <div class="wbx out" style="--i:5"><p>dash Emeka 5k</p><span class="tm">13:28<svg class="tk" width="16" height="11" viewBox="0 0 24 16" fill="none" stroke="#53BDEB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 9l4 4L14 3M9 12l2 1.5L21 3"/></svg></span></div>
+          <div class="wgrp" style="--i:6"><div class="wbx in" id="c2L4"><p>Send <b>₦5,000</b> to Emeka Okafor · Access Bank?</p><span class="tm">13:28</span></div><div class="wbtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Enter PIN securely</div></div>
+        </div>
+        <div class="c2-input"><div class="c2-field"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#667781" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 1.6 2.4 2.4 4 2.4s3-.8 4-2.4"/></svg><span>Message</span><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#667781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11l-8 8a5 5 0 01-7-7l8-8a3.5 3.5 0 015 5l-8 8a2 2 0 01-3-3l7-7"/></svg><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#667781" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div><span class="c2-mic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></span></div>
+      </div>
+      <article class="c2-st s1"><em>01 · Say it</em><h3>Type it the way you talk</h3><p>Pidgin, Yoruba, Hausa or Igbo mixed with English is fine. "45k" and "1.2m" are understood.</p></article>
+      <article class="c2-st s2"><em>02 · Snap it</em><h3>Send a photo, get an entry</h3><p>Receipts, products, even a handwritten account number. Atlas reads it and does the rest.</p></article>
+      <article class="c2-st s3"><em>03 · Let it tell you</em><h3>It messages you first</h3><p>A stuck order, low stock, a customer paying. You hear it from Atlas before you go looking.</p></article>
+      <article class="c2-st s4"><em>04 · Safe with money</em><h3>Money moves only when you say</h3><p>Atlas checks the account name, then asks for your PIN. The PIN is never kept in the chat.</p></article>
+      <i class="lk l1"></i><i class="lk l2"></i><i class="lk l3"></i><i class="lk l4"></i>
     </div>
     <div class="pills rv"><span>Create invoices</span><span>Update stock</span><span>Mark orders shipped</span><span>Check your wallet</span><span>More than one store</span></div>
   </div>
@@ -357,7 +374,7 @@
         <p>Your shop and your money, in one account.</p>
         <a class="btn btn-green btn-md" href="#">Open your free account</a>
         <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
-        <div class="ndpr"><div class="ndpr-row"><img src="assets/ndpr-trust-mark.png" alt="NDPR trust mark"><div class="qr">QR</div></div><b>NDPR Data Compliant, 2026</b></div>
+        <img class="ndpr-tag" src="assets/ndpr-tag.png" alt="NDPR Data Compliant, 2024" width="376" height="304">
       </div>
       <div class="foot-cols">
         <div><h4>Products</h4><a href="business.html">Business account</a><a href="storefront.html">Storefront</a><a href="pos.html">Vant POS</a><a href="atlas.html">Atlas on WhatsApp</a><a href="business.html#books">Invoices and Books</a><a href="business.html#loans">Loans</a></div>

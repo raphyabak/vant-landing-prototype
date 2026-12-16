@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="claude:search" content="Marketing site prototype for Vant, a money and selling platform for African businesses. Browse the home page and pages for business accounts, POS, Atlas on WhatsApp, Storefront, pricing and company. Bold green and ink design with sticker-style cards, similar to a modern fintech landing page.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vant · Atlas on WhatsApp</title>
-<meta name="claude:search" content="Marketing site prototype for Vant, a money and selling platform for African businesses. Browse the home page and pages for business accounts, POS, Atlas on WhatsApp, Storefront, pricing and company. Bold green and ink design with sticker-style cards, similar to a modern fintech landing page.">
 <meta name="description" content="Your business assistant, already in your WhatsApp. Invoice customers, check your numbers, log receipts and send money by message.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,15 +77,18 @@
 
 <section class="band" id="six" data-path="ink">
   <div class="wrap">
-    <div class="band-head"><span class="tagsq">Six jobs, one message</span><h2 class="h2 rv">You do not open an app. You just message Atlas.</h2><p class="lead rv">In plain English or Pidgin, it understands amounts like "45k" and "1.2m", and it does two jobs in one message if you ask.</p></div>
-    <div class="g3">
-      <article class="card rv"><span class="tagsq">Invoice a customer</span><h3>"invoice Emeka ₦45,000 for 3 bags"</h3><p>Created, payment link attached, sent.</p></article>
-      <article class="card green rv"><span class="tagsq ink">Check your numbers</span><h3>"how much today?"</h3><p>Live revenue, orders and your top product.</p></article>
-      <article class="card rv"><span class="tagsq">Log a receipt</span><h3>Snap a photo</h3><p>Amount and vendor read for you, expense logged.</p></article>
-      <article class="card dark rv"><span class="tagsq">Send money</span><h3>Type it or photograph it</h3><p>An account number typed or on paper. You confirm, then enter your PIN.</p></article>
-      <article class="card rv"><span class="tagsq">Add a product</span><h3>Photograph what you sell</h3><p>Name, description and category written for you, live on your shop.</p></article>
-      <article class="card gold rv"><span class="tagsq ink">Check orders</span><h3>"pending orders"</h3><p>What still needs to be dispatched, in one list.</p></article>
-    </div>
+    <div class="band-head"><span class="tagsq">Six jobs, one message</span><h2 class="h2 rv">You do not open an app. You just message Atlas.</h2><p class="lead rv">In plain English or Pidgin, it understands amounts like "45k" and "1.2m", and it does two jobs in one message if you ask. Pick a job and watch it happen.</p></div>
+    <div class="atl-track" id="atlTrack"><div class="atl-demo">
+      <div class="atl-tabs" role="tablist" aria-label="What Atlas can do">
+        <button class="atl-tab on" role="tab" data-c="invoice"><i>01</i><span><b>Invoice a customer</b><small>"invoice Emeka ₦45,000 for 3 bags"</small></span></button>
+        <button class="atl-tab" role="tab" data-c="numbers"><i>02</i><span><b>Check your numbers</b><small>"how much today?"</small></span></button>
+        <button class="atl-tab" role="tab" data-c="receipt"><i>03</i><span><b>Log a receipt</b><small>Snap a photo</small></span></button>
+        <button class="atl-tab" role="tab" data-c="send"><i>04</i><span><b>Send money</b><small>Type it or photograph it</small></span></button>
+        <button class="atl-tab" role="tab" data-c="product"><i>05</i><span><b>Add a product</b><small>Photograph what you sell</small></span></button>
+        <button class="atl-tab" role="tab" data-c="orders"><i>06</i><span><b>Check orders</b><small>"pending orders"</small></span></button>
+      </div>
+      <div class="wa" id="waDemo"><div class="wa-head"><span class="wa-av">A</span><div><b>Atlas</b><small>Vant business assistant</small></div></div><div class="wa-body" aria-live="polite"></div><div class="wa-foot"><span>Message</span><i></i></div></div>
+    </div></div>
   </div>
 </section>
 <section class="band band-ink" data-path="green">
@@ -97,7 +100,15 @@
         <p>Type "send 5k to Ade OPay 0812345678" and Atlas knows what you mean. If someone writes an account number on paper, take a photo. Atlas reads it, even handwriting, finds the account name and shows the fee. It only moves the money after you confirm.</p>
         <ul class="ticks light rv"><li>Reads numbers on receipts, cards and screenshots</li><li>Checks the account name first</li><li>Your PIN goes in a secure field and never stays in the chat</li></ul>
       </div>
-      <div class="fb-vis rv"><div class="mini"><h4>Photo · handwritten account number</h4><div class="row g"><span>Emeka Okafor · Access Bank</span><b>0123456789</b></div><div class="row"><span>Amount</span><b>₦15,000</b></div><div class="row y"><span>Fee</span><b>₦26.88</b></div><div class="total"><span>Total</span><b>₦15,026.88</b></div><div class="btnrow"><em class="ok">Enter PIN to confirm</em></div></div></div>
+      <div class="fb-vis rv"><div class="wa wa-static">
+        <div class="wa-head"><span class="wa-av">A</span><div><b>Atlas</b><small>online</small></div></div>
+        <div class="wa-body">
+          <div class="wb u"><div class="note"><em>Emeka Okafor</em><em>Access Bank</em><em>0123456789</em></div><span class="tm">10:42</span></div>
+          <div class="wb b">Got it. I read this account:<div class="wcard"><div class="r g"><span>Emeka Okafor · Access Bank</span><b>0123456789</b></div><div class="r"><span>How much?</span></div></div><span class="tm">10:42</span></div>
+          <div class="wb u">15k<span class="tm">10:43 <s>✓✓</s></span></div>
+          <div class="wb b"><div class="wcard"><div class="r"><span>Amount</span><b>₦15,000</b></div><div class="r y"><span>Fee</span><b>₦26.88</b></div><div class="r t"><span>Total</span><b>₦15,026.88</b></div></div>Enter your PIN in the secure box to confirm.<div class="pin"><i></i><i></i><i></i><i></i><span>Secure PIN</span></div><span class="tm">10:43</span></div>
+        </div>
+      </div></div>
     </div>
   </div>
 </section>
@@ -107,10 +118,13 @@
       <div class="fb-copy">
         <span class="tagsq">Ask it</span>
         <h2 class="h2 rv">Ask Atlas. Get a real answer in plain English.</h2>
-        <p>No dashboard to find and no graph to decode. Atlas pulls the live numbers from your business and answers like a person.</p>
-        <div class="chips"><em>How much did I make last Tuesday?</em><em>Who hasn't paid me yet?</em><em>What's my best-selling product?</em><em>How is this week against last?</em><em>How many orders are pending?</em></div>
+        <p>No dashboard to find and no graph to decode. Atlas pulls the live numbers from your business and answers like a person. Tap a question and see.</p>
       </div>
-      <div class="fb-vis rv"><div class="mini"><h4>Atlas · online</h4><div class="row"><span>how much this week</span></div><div class="row g" style="font-weight:500;line-height:1.45;display:block">This week you made <b style="font-size:inherit">₦312,500</b> from 18 orders, up 28% on last week. Best product: Ankara Blazer (7 sold). 3 orders still need dispatching.</div></div></div>
+      <div class="fb-vis rv"><div class="wa" id="waAsk">
+        <div class="wa-head"><span class="wa-av">A</span><div><b>Atlas</b><small>online</small></div></div>
+        <div class="wa-body" aria-live="polite"></div>
+        <div class="wa-chips"><button data-q="0">How much did I make last Tuesday?</button><button data-q="1">Who hasn't paid me yet?</button><button data-q="2">What's my best-selling product?</button><button data-q="3">How is this week against last?</button><button data-q="4">How many orders are pending?</button></div>
+      </div></div>
     </div>
     <div class="fb flip">
       <div class="fb-copy">
@@ -118,10 +132,60 @@
         <h2 class="h2 rv">You did not ask. Atlas messaged you anyway.</h2>
         <p>Atlas watches your business in the background. Owners and managers get a note when an order is stuck over 2 hours, stock is down to 3 or fewer, a customer pays, or a day runs 30% ahead of yesterday. A daily summary is optional.</p>
       </div>
-      <div class="fb-vis rv"><div class="mini"><h4>Atlas · just now</h4><div class="row y"><span>Order #208 has waited 2 hours</span></div><div class="row"><span>Ankara Blazer: 3 left</span></div><div class="row g"><span>Ngozi O. just paid ₦38,000</span></div></div></div>
+      <div class="fb-vis rv"><div class="wa wa-static">
+        <div class="wa-head"><span class="wa-av">A</span><div><b>Atlas</b><small>Today</small></div></div>
+        <div class="wa-body">
+          <div class="wb b alert"><b>Order #208 is stuck</b>Waiting 2 hours with no dispatch. Want me to remind the team?<div class="qr-row"><em>Remind team</em><em>Open order</em></div><span class="tm">09:14</span></div>
+          <div class="wb b alert"><b>Low stock</b>Ankara Blazer: 3 left.<span class="tm">11:02</span></div>
+          <div class="wb b alert good"><b>Payment received</b>Ngozi O. just paid ₦38,000.<span class="tm">13:27</span></div>
+          <div class="wb u">Remind team<span class="tm">13:28 <s>✓✓</s></span></div>
+          <div class="wb b">Done. I have messaged the team.<span class="tm">13:28</span></div>
+        </div>
+      </div></div>
     </div>
   </div>
 </section>
+<script>
+(function(){
+  var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function mk(c,h,x){var d=document.createElement('div');d.className='wb '+c+(x?' '+x:'');d.innerHTML=h;return d}
+  var C={
+    invoice:[['u','invoice Emeka ₦45,000 for 3 bags'],['b','<div class="wcard inv"><small>Invoice #1042</small><strong>₦45,000</strong><div class="r"><span>Emeka · 3 bags</span></div><div class="r g"><span>Payment link</span><b>vant.ng/pay/1042</b></div></div>Created with a payment link. Send it now?<div class="qr-row"><em class="hit">Send on WhatsApp</em><em>Copy link</em></div>'],['u','send on whatsapp'],['b','Sent to Emeka. I will tell you the moment he pays.']],
+    numbers:[['u','how much today?'],['b','Today so far you have made <b>₦128,400</b> from 9 orders.<br>Top product: Ankara Blazer.']],
+    receipt:[['u','<div class="photo"><img src="assets/photos/atlas-receipt.jpg" alt="A printed receipt held up to the camera" width="520" height="780"></div>'],['b','Read it: <b>₦12,500</b> · Mama Put Supplies.<br>Logged as an expense under Supplies.']],
+    send:[['u','send 5k to Ade OPay 0812345678'],['b','<div class="wcard"><div class="r g"><span>Ade · OPay</span><b>0812345678</b></div><div class="r"><span>Amount</span><b>₦5,000</b></div><div class="r y"><span>Fee</span><b>₦26.88</b></div></div>Account name found. Enter your PIN in the secure box to confirm.<div class="pin"><i></i><i></i><i></i><i></i><span>Secure PIN</span></div>']],
+    product:[['u','<div class="photo"><img src="assets/photos/atlas-product.jpg" alt="Ankara wax-print skirt" width="520" height="348"></div>'],['b','Added <b>Ankara wax-print skirt</b> under Clothing, with a description. What price?'],['u','38k'],['b','Live on your shop at ₦38,000.']],
+    orders:[['u','pending orders'],['b','<b>3 orders</b> to dispatch:<div class="wcard"><div class="r y"><span>#208 Ngozi O. · 2 items</span><b>2h</b></div><div class="r"><span>#209 Tunde A. · 1 item</span><b>45m</b></div><div class="r"><span>#210 Ife B. · 4 items</span><b>10m</b></div></div>']]
+  };
+  var Q=[['Last Tuesday you made <b>₦96,200</b> from 7 orders.'],['<b>2 invoices</b> are unpaid:<div class="wcard"><div class="r y"><span>Kemi S. · overdue 3 days</span><b>₦22,000</b></div><div class="r"><span>Bayo T. · due Friday</span><b>₦60,000</b></div></div>'],['Your best seller is <b>Ankara Blazer</b>, 7 sold this week.'],['This week you made <b>₦312,500</b> from 18 orders, up 28% on last week. 3 orders still need dispatching.'],['<b>3 orders</b> are waiting to be dispatched, the oldest for 2 hours.']];
+  function scrollEnd(b){b.scrollTop=b.scrollHeight}
+  function typing(b){var t=mk('b','<span class="dots"><i></i><i></i><i></i></span>','typing');b.appendChild(t);scrollEnd(b);return t}
+  function play(body,items,tok,done){
+    var i=0;(function next(){
+      if(tok.v!==tok.cur||i>=items.length){done&&done();return}
+      var it=items[i++],bot=it[0]==='b';
+      if(rm){body.appendChild(mk(it[0],it[1]));scrollEnd(body);next();return}
+      if(bot){var t=typing(body);setTimeout(function(){if(tok.v!==tok.cur)return;t.remove();body.appendChild(mk('b',it[1],'pop'));scrollEnd(body);setTimeout(next,700)},800)}
+      else{setTimeout(function(){if(tok.v!==tok.cur)return;body.appendChild(mk('u',it[1],'pop'));scrollEnd(body);setTimeout(next,500)},i===1?250:500)}
+    })()
+  }
+  var demo=document.getElementById('waDemo');if(demo){
+    var body=demo.querySelector('.wa-body'),tok={v:0,cur:0},keys=['invoice','numbers','receipt','send','product','orders'],cur=-1,tabs=document.querySelectorAll('.atl-tab'),track=document.getElementById('atlTrack');
+    function show(k){tok.v=++tok.cur;body.innerHTML='';play(body,C[k],{v:tok.v,get cur(){return tok.cur}})}
+    function pick(i){if(i===cur)return;cur=i;tabs.forEach(function(x,j){x.classList.toggle('on',j===i)});show(keys[i])}
+    function pos(){var r=track.getBoundingClientRect(),span=track.offsetHeight-innerHeight;if(span<=0)return 0;return Math.min(.999,Math.max(0,-r.top/span))}
+    var tick=false;function onScroll(){if(tick)return;tick=true;requestAnimationFrame(function(){tick=false;var r=track.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;pick(Math.floor(pos()*keys.length))})}
+    addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+    tabs.forEach(function(b,i){b.addEventListener('click',function(){var span=track.offsetHeight-innerHeight;var top=track.getBoundingClientRect().top+scrollY;scrollTo({top:top+span*((i+.5)/keys.length),behavior:'instant'});pick(i)})});
+    new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&cur<0){pick(Math.floor(pos()*keys.length));o.disconnect()}},{threshold:.2}).observe(demo);
+  }
+  var ask=document.getElementById('waAsk');if(ask){
+    var ab=ask.querySelector('.wa-body'),at={v:0,cur:0};
+    ab.appendChild(mk('b','Hi, I am Atlas. Ask me about your business.'));
+    ask.querySelectorAll('.wa-chips button').forEach(function(b){b.addEventListener('click',function(){var q=+b.dataset.q;at.v=++at.cur;ab.appendChild(mk('u',b.textContent,'pop'));scrollEnd(ab);play(ab,[['b',Q[q][0]]],{v:at.v,get cur(){return at.cur}})})});
+  }
+})();
+</script>
 
 <section class="closing" data-path="ink">
   <div class="wrap">
@@ -148,7 +212,7 @@
         <p>Your shop and your money, in one account.</p>
         <a class="btn btn-green btn-md" href="#">Open your free account</a>
         <div class="badges"><a class="ap" href="https://apps.apple.com/app/vant-business/id6744277881" aria-label="Download on the App Store"><img src="assets/badges/appstore.svg" alt="Download on the App Store"></a><a class="gp" href="https://play.google.com/store/apps/details?id=com.vantapp.vantbussiness" aria-label="Get it on Google Play"><img src="assets/badges/googleplay.png" alt="Get it on Google Play"></a></div>
-        <div class="ndpr"><div class="ndpr-row"><img src="assets/ndpr-trust-mark.png" alt="NDPR trust mark"><div class="qr">QR</div></div><b>NDPR Data Compliant, 2026</b></div>
+        <img class="ndpr-tag" src="assets/ndpr-tag.png" alt="NDPR Data Compliant, 2024" width="376" height="304">
       </div>
       <div class="foot-cols">
         <div><h4>Products</h4><a href="business.html">Business account</a><a href="storefront.html">Storefront</a><a href="pos.html">Vant POS</a><a href="atlas.html">Atlas on WhatsApp</a><a href="business.html#books">Invoices and Books</a><a href="business.html#loans">Loans</a></div>
