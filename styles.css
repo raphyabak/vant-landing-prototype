@@ -102,7 +102,7 @@ body{position:relative}
 .sheet>a:not(.btn){font-family:var(--display);font-weight:800;font-size:40px;letter-spacing:-.03em;padding:6px 0;opacity:0;transform:translateY(14px);transition:opacity .3s,transform .4s var(--ease)}
 .sheet.open>a:not(.btn){opacity:1;transform:none}
 .sheet.open>a:nth-child(2){transition-delay:.04s}.sheet.open>a:nth-child(3){transition-delay:.08s}.sheet.open>a:nth-child(4){transition-delay:.12s}.sheet.open>a:nth-child(5){transition-delay:.16s}
-.sheet .btn{margin-top:18px}
+.sheet .btn{margin-top:22px;font-size:19px;padding:17px 30px;width:calc(100% - var(--sx));align-self:flex-start}
 .sheet .badges{margin-top:auto}
 .dlbar{position:fixed;z-index:40;left:0;right:0;bottom:0;display:none;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:2px solid var(--ink);transform:translateY(110%);transition:transform .35s var(--ease)}
 .dlbar.show{transform:none}
